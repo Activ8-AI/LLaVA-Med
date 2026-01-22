@@ -13,9 +13,9 @@ classifiers = [
     "License :: OSI Approved :: Apache Software License",
 ]
 dependencies = [
-    "transformers==4.36.2",
+    "transformers==4.53.0",
     "tokenizers>=0.15.0",
-    "sentencepiece==0.1.99",
+    "sentencepiece==0.2.1",
     "shortuuid",
     "accelerate==0.21.0",
     "peft==0.4.0",
@@ -24,7 +24,7 @@ dependencies = [
     "markdown2[all]",
     "protobuf",
     "numpy",
-    "scikit-learn==1.2.2",
+    "scikit-learn==1.5.0",
     "gradio==3.35.2",
     "gradio_client==0.2.9",
     "requests",
